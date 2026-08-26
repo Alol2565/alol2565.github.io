@@ -182,7 +182,7 @@ p:last-child { margin-bottom: 0; }
 .subhead:first-of-type { margin-top: .2rem; }
 
 /* Warm serif theme accents */
-h1, .brand, .subhead { font-family: ui-serif, 'Iowan Old Style', 'Palatino', Georgia, serif; }
+h1, .brand, .subhead, .name-serif { font-family: ui-serif, 'Iowan Old Style', 'Palatino', Georgia, serif; }
 h1 { letter-spacing: -.015em; font-weight: 650; }
 .subhead { font-style: italic; font-weight: 600; font-size: 1rem; }
 .hero { background: radial-gradient(760px 260px at 22% -50px, rgba(236, 166, 104, .18), transparent 72%); }
